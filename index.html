@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="Jednostavan vodič za 4 dana kajaka i obilaska Lefkade iz Kalamitsija."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <title>Lefkada 4 dana — jednostavan vodič</title>
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#dani">Preskoči na dane</a>
+
+    <header class="hero">
+      <div class="hero__inner">
+        <p class="eyebrow">Polazak iz Kalamitsija</p>
+        <h1>Lefkada 4 dana — jednostavan vodič</h1>
+        <p class="hero__text">
+          Jedan ekran, veliki tasteri i direktno otvaranje Google Maps.
+        </p>
+      </div>
+    </header>
+
+    <div class="sticky-map-bar">
+      <div class="sticky-map-bar__inner">
+        <a
+          class="button button--primary button--huge"
+          id="base-maps-link"
+          href="https://www.google.com/maps/dir/?api=1&destination=38.756203,20.603172&travelmode=driving"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Otvori Google Maps do baze Kalamitsi"
+        >
+          Otvori Google Maps — baza Kalamitsi
+        </a>
+      </div>
+    </div>
+
+    <main>
+      <section class="top-grid" aria-label="Najvažnije informacije">
+        <article class="panel panel--important">
+          <h2>Danas najvažnije</h2>
+          <ul class="big-list">
+            <li>Kreni rano ujutru.</li>
+            <li>Ne idi ako duva zapadni vetar.</li>
+            <li>Ako more nije mirno, promeni plan.</li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <h2>Izaberi dan</h2>
+          <label class="select-label" for="day-select">Skoči odmah na plan</label>
+          <select id="day-select" class="day-select">
+            <option value="">Izaberi dan</option>
+          </select>
+        </article>
+      </section>
+
+      <section class="quick-actions" aria-label="Brze akcije">
+        <button class="button button--secondary" type="button" id="print-guide">
+          Štampaj vodič
+        </button>
+        <a class="button button--call" id="call-luka" href="tel:+381606533303">
+          Posalji poruku Luki
+        </a>
+      </section>
+
+      <section class="base-card" id="base-card" aria-labelledby="base-title"></section>
+
+      <section class="emergency" aria-labelledby="help-title">
+        <h2 id="help-title">Pomoć i bezbednost</h2>
+        <ul class="big-list">
+          <li>Ne kreći ako ima jak vetar.</li>
+          <li>Ako nisi siguran, ostani blizu obale.</li>
+          <li>Ponesi vodu, kapu, telefon u vodootpornoj futroli.</li>
+          <li>Proveri vremensku prognozu pre polaska.</li>
+        </ul>
+      </section>
+
+      <section id="dani" class="days" aria-label="Plan po danima"></section>
+
+      <section class="home-screen" aria-labelledby="home-screen-title">
+        <h2 id="home-screen-title">Dodaj na početni ekran</h2>
+        <ol class="steps">
+          <li>Na telefonu otvori ovaj sajt u browseru.</li>
+          <li>Pritisni Share / Podeli.</li>
+          <li>Izaberi Add to Home Screen / Dodaj na početni ekran.</li>
+        </ol>
+      </section>
+    </main>
+
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Lefkada vodič</title>
+  <desc id="desc">Ikonica sa morem, suncem i kajakom.</desc>
+  <rect width="512" height="512" rx="96" fill="#fff7ed"/>
+  <circle cx="370" cy="132" r="64" fill="#f59e0b"/>
+  <path d="M74 314c70-64 136-64 204 0 53 50 103 52 160 7v74c-62 42-122 35-178-16-63-58-122-55-186 8z" fill="#0f766e"/>
+  <path d="M74 222c88-74 178-74 270 0 33 27 64 37 94 31v61c-48 12-96-2-144-42-75-62-148-62-220 0z" fill="#38bdf8"/>
+  <path d="M135 316c54 47 119 47 194 0" fill="none" stroke="#7c2d12" stroke-width="24" stroke-linecap="round"/>
+  <path d="M169 274l160 92" stroke="#7c2d12" stroke-width="18" stroke-linecap="round"/>
+</svg>

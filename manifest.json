@@ -1,0 +1,17 @@
+{
+  "name": "Lefkada 4 dana — jednostavan vodič",
+  "short_name": "Lefkada vodič",
+  "description": "Jednostavan vodič za 4 dana kajaka i obilaska Lefkade iz Kalamitsija.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
